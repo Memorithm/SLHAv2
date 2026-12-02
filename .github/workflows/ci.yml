@@ -8,6 +8,8 @@ on:
     # Feature branches are covered by `pull_request`; `push` covers master.
     branches: [master]
   pull_request:
+  # Manual recovery from hosted allocation failures; keep untrusted code off self-hosted runners.
+  workflow_dispatch:
 
 permissions:
   contents: read
